@@ -28,7 +28,8 @@ kaplay({
   width: 160,
   height: 144,
   background: [27, 27, 27],
-  scale: 4
+  scale: 4,
+  canvas: document.querySelector("#mycanvas")
 })
     loadAseprite("ending_cutscene_part1", "./sprites/assets/animations/ending_cutscene_part1.png", "./sprites/assets/animations/ending_cutscene_part1.json");
     loadAseprite("ending_cutscene_part2", "./sprites/assets/animations/ending_cutscene_part2.png", "./sprites/assets/animations/ending_cutscene_part2.json");

@@ -1,0 +1,84 @@
+body {
+  background-color: lightgray;
+}
+
+.container {
+  max-width: 600px;
+  display: block;
+  margin: 10vh auto 5vh auto;
+  /* transform: translateY(-50%); */
+}
+
+#mycanvas {
+  width: 100% !important;
+  height: calc(100%) !important;
+}
+
+#controls-container {
+  /* background-color: aqua; */
+  max-width: 600px;
+  height: 30vh;
+  margin: 10vh auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+#dpad {
+  width: 49%;
+  height: 30vh;
+  /* background-color: salmon; */
+}
+#actions {
+  width: 49%;
+  height: 30vh;
+  /* background-color: salmon; */
+}
+
+.row {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-around;
+}
+
+#up, #down, #left, #right {
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+  background-color: #ffcb04;
+  /* margin: 1px 16px; */
+  border-radius: 50%;
+  box-shadow: 3px 5px #888888;
+}
+
+#a-button, #b-button {
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+  /* background-color: salmon; */
+  /* margin: 1px 16px; */
+  border-radius: 50%;
+  box-shadow: 3px 5px #888888;
+  
+}
+
+#a-row {
+  width: 60%;
+  margin: 0 auto;
+  justify-content: end;
+}
+
+#b-row {
+  width: 60%;
+  margin: 0 auto;
+  justify-content: start;
+}
+
+#a-button {
+  background-color: royalblue;
+}
+
+#b-button {
+  background-color: seagreen;
+}

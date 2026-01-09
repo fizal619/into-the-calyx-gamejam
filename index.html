@@ -1,9 +1,47 @@
 <!DOCTYPE html>
 <html>
+
 <head>
-<title>b1tjam2</title>
+  <title>b1tjam2</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body style="overflow:hidden">
-<script src="src/main.js" type="module"></script>
+  <div class="container">
+    <canvas id="mycanvas"></canvas>
+  </div>
+
+  <div id="controls-container">
+    <div id="dpad">
+      <div class="row">
+        <div class="button" id="up"></div>
+      </div>
+      <div class="row">
+        <div class="button"  id="left"></div>
+        <div class="button"  id="right"></div>
+      </div>
+      <div class="row">
+        <div class="button"  id="down"></div>
+      </div>
+    </div>
+
+    <div id="actions">
+      <br>
+      <br>
+      <div id="a-row" class="row">
+        <div class="button"  id="a-button"></div>
+      </div>
+      <div id="b-row" class="row">
+        <div class="button" id="b-button"></div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <script src="src/main.js" type="module"></script>
+  <script src="controller.js"></script>
 </body>
+
 </html>
